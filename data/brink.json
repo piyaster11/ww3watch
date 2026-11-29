@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T05:56:12Z",
+ "updated": "2026-11-29T05:08:07Z",
  "score": 6.5,
  "band": "DANGER",
  "factors": [
@@ -263,7 +263,7 @@
     }
    ],
    "kind": "live",
-   "asof": "2026-11-28T05:56:12Z"
+   "asof": "2026-11-29T05:08:07Z"
   },
   {
    "id": "markets",
@@ -306,8 +306,8 @@
    "id": "fear",
    "name": "Market fear (VIX, gold, oil, defense)",
    "weight": 0.08,
-   "score": 4.8,
-   "why": "Average 1-year percentile of fear assets: 42%",
+   "score": 4.5,
+   "why": "Average 1-year percentile of fear assets: 39%",
    "rows": [
     {
      "label": "VIX fear index",
@@ -317,14 +317,14 @@
     },
     {
      "label": "Gold",
-     "v": 3639.6,
+     "v": 3668.5,
      "pct": 2,
      "link": "https://finance.yahoo.com/quote/GC%3DF"
     },
     {
      "label": "Brent oil",
-     "v": 95.44,
-     "pct": 60,
+     "v": 90.84,
+     "pct": 46,
      "link": "https://finance.yahoo.com/quote/BZ%3DF"
     },
     {
@@ -335,7 +335,7 @@
     }
    ],
    "kind": "live",
-   "asof": "2026-11-28T05:56:12Z"
+   "asof": "2026-11-29T05:08:07Z"
   },
   {
    "id": "doomsday",
@@ -524,6 +524,10 @@
   ],
   [
    "2026-11-28",
+   6.5
+  ],
+  [
+   "2026-11-29",
    6.5
   ]
  ],
