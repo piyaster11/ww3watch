@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:46:36Z",
+ "updated": "2026-12-01T13:48:29Z",
  "score": 6.5,
  "band": "DANGER",
  "factors": [
@@ -263,7 +263,7 @@
     }
    ],
    "kind": "live",
-   "asof": "2026-11-30T05:46:36Z"
+   "asof": "2026-12-01T13:48:29Z"
   },
   {
    "id": "markets",
@@ -306,36 +306,36 @@
    "id": "fear",
    "name": "Market fear (VIX, gold, oil, defense)",
    "weight": 0.08,
-   "score": 4.6,
-   "why": "Average 1-year percentile of fear assets: 39%",
+   "score": 4.4,
+   "why": "Average 1-year percentile of fear assets: 38%",
    "rows": [
     {
      "label": "VIX fear index",
-     "v": 23.81,
-     "pct": 88,
+     "v": 20.96,
+     "pct": 82,
      "link": "https://finance.yahoo.com/quote/%5EVIX"
     },
     {
      "label": "Gold",
-     "v": 3682.0,
-     "pct": 2,
+     "v": 3674.8,
+     "pct": 3,
      "link": "https://finance.yahoo.com/quote/GC%3DF"
     },
     {
      "label": "Brent oil",
-     "v": 91.89,
-     "pct": 49,
+     "v": 90.82,
+     "pct": 46,
      "link": "https://finance.yahoo.com/quote/BZ%3DF"
     },
     {
      "label": "US defense stocks (ITA)",
-     "v": 70.36,
-     "pct": 20,
+     "v": 71.19,
+     "pct": 22,
      "link": "https://finance.yahoo.com/quote/ITA"
     }
    ],
    "kind": "live",
-   "asof": "2026-11-30T05:46:36Z"
+   "asof": "2026-12-01T13:48:29Z"
   },
   {
    "id": "doomsday",
@@ -532,6 +532,10 @@
   ],
   [
    "2026-11-30",
+   6.5
+  ],
+  [
+   "2026-12-01",
    6.5
   ]
  ],
