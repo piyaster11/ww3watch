@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:48:29Z",
+ "updated": "2026-12-02T19:45:34Z",
  "score": 6.5,
  "band": "DANGER",
  "factors": [
@@ -263,7 +263,7 @@
     }
    ],
    "kind": "live",
-   "asof": "2026-12-01T13:48:29Z"
+   "asof": "2026-12-02T19:45:34Z"
   },
   {
    "id": "markets",
@@ -311,31 +311,31 @@
    "rows": [
     {
      "label": "VIX fear index",
-     "v": 20.96,
-     "pct": 82,
+     "v": 18.48,
+     "pct": 65,
      "link": "https://finance.yahoo.com/quote/%5EVIX"
     },
     {
      "label": "Gold",
-     "v": 3674.8,
-     "pct": 3,
+     "v": 3690.1,
+     "pct": 4,
      "link": "https://finance.yahoo.com/quote/GC%3DF"
     },
     {
      "label": "Brent oil",
-     "v": 90.82,
-     "pct": 46,
+     "v": 92.68,
+     "pct": 51,
      "link": "https://finance.yahoo.com/quote/BZ%3DF"
     },
     {
      "label": "US defense stocks (ITA)",
-     "v": 71.19,
-     "pct": 22,
+     "v": 72.51,
+     "pct": 33,
      "link": "https://finance.yahoo.com/quote/ITA"
     }
    ],
    "kind": "live",
-   "asof": "2026-12-01T13:48:29Z"
+   "asof": "2026-12-02T19:45:34Z"
   },
   {
    "id": "doomsday",
@@ -536,6 +536,10 @@
   ],
   [
    "2026-12-01",
+   6.5
+  ],
+  [
+   "2026-12-02",
    6.5
   ]
  ],
