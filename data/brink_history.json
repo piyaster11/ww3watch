@@ -1133,6 +1133,22 @@
 "fear": 4.7,
 "doomsday": 9
 }
+},
+{
+"date": "2026-12-10",
+"score": 6.5,
+"mode": "live",
+"factors": {
+"greatpower": 7,
+"wars": 7,
+"nuclear": 7,
+"mobilization": 6,
+"chokepoints": 7,
+"advisories": 4.9,
+"markets": 4.9,
+"fear": 4.8,
+"doomsday": 9
+}
 }
 ],
 "events": [
